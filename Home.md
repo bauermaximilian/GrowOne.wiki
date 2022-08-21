@@ -1,0 +1,3 @@
+![banner](https://user-images.githubusercontent.com/21185621/185809385-4c84bc14-0efa-4468-a9d9-c12e281801b4.svg)
+
+Welcome to the _GrowOne_ wiki! Here, you will find information on how to build and set up your own _GrowOne_ device and hints on troubleshooting. Feel free to ask questions or make suggestions in the "Discussions" of this project, or open new issues if you come across any bugs.
