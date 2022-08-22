@@ -2,7 +2,7 @@
 
 Welcome to the _GrowOne_ wiki! Here, you will find information on how to build and set up your own _GrowOne_ device and hints on troubleshooting. Feel free to ask questions or make suggestions in the "Discussions" of this project, or open new issues if you come across any bugs.
 
-- [Setup GrowOne](https://github.com/bauermaximilian/GrowOne/wiki/Setup-GrowOne)
-- [Architecture](https://github.com/bauermaximilian/GrowOne/wiki/Architecture)
+- [How to setup GrowOne](https://github.com/bauermaximilian/GrowOne/wiki/Setup-GrowOne)
+- [System architecture (for developers)](https://github.com/bauermaximilian/GrowOne/wiki/Architecture)
 - [Discussions (feedback, questions or suggestions)](https://github.com/bauermaximilian/GrowOne/discussions)
 - [Issues (bugs or feature requests)](https://github.com/bauermaximilian/GrowOne/issues)
