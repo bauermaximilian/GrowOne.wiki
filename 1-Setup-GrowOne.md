@@ -1,6 +1,6 @@
 The following instructions describe one possible way on how to install _GrowOne_ on your hardware and how to connect supported hardware components to the board. Please note that it can not be guaranteed that these steps will work exactly as described on your specific hardware and might require some additional tinkering and debugging - so having some experience with C# and electronics is strongly recommended.
 
-## Software
+## 1.1 Software
 
 To install the application on your ESP32, you will need **Visual Studio 2022 Community Edition**
 (or better) with the **nanoFramework extension** and the firmware flasher CLI tool **nanoff** 
@@ -35,7 +35,7 @@ the web interface was started - is indicated by a rising sequence of two beeps. 
 device will play a sequence of two descending beeps. A serious error is indicated by 4 descending 
 beeps and is usually followed by a device reboot.
 
-## Hardware
+## 1.2 Hardware
 
 The software was written using an development board with an **ESP32-WROOM-32** chip, 4MB flash, 
 520KB SRAM (without PSRAM). It can either be used on a breadboard and then connected with
@@ -44,7 +44,7 @@ As the approach described below was built using parts already available, it migh
 or most economic - so the following should be seen as the description of a proof-of-concept rather
 than a step-by-step instruction.
 
-### Power source
+### 1.2.1 Power source
 
 In the approach described here, an external 12V power source was both
 connected to a step-down converter that had a 5V output, as well as to a magnetic valve that 
@@ -54,7 +54,7 @@ be noted that this could be simplified to connect a 5V converter directly to the
 pump with a lower voltage instead - but the small low-voltage pumps used in early development got 
 clogged and stalled frequently due to sediments from the fertilizer in the water.
 
-### HC-SR04 (water fill level)
+### 1.2.2 HC-SR04 (water fill level)
 
 As mentioned above, the **HC-SR04** sensor used for checking the fill level of a connected water 
 tank requires a 5V power input. The "HC-SR04 echo pin" and the "HC-SR04 trigger pin" (25 and 26 
@@ -62,7 +62,7 @@ by default) need to be connected to the "ECHO" and the "TRIGGER" pin of the modu
 protection of the ESP32 from overvoltage, an additional 1kΩ resistor was added between the "ECHO" 
 pin of the module and the GPIO pin of the board ([source](https://sheldondwill.wordpress.com/2014/02/04/using-an-ultrasonic-sensor-hc-sr04-with-a-3-3v-micro-controller-tiva-c-series/)).
 
-### DHT22 (temperature and humidity)
+### 1.2.3 DHT22 (temperature and humidity)
 
 For connecting the temperature/humidity sensor **DHT22**, the "DHT22 echo pin" and the 
 "DHT22 trigger pin" (12 and 14 by default) need to be connected to the "DATA" pin of the sensor.
@@ -75,7 +75,7 @@ in GrowOne, the "Sensor switch pin" (22 by default) can be used to control a rel
 the connection to the sensor data pin until the program is actually initializing. Alternatively, 
 that "SensorSwitchPin" could also be used as +3.3V for the sensor - but this hasn't been tested.
 
-### Capacitive soil moisture sensor 
+### 1.2.4 Capacitive soil moisture sensor 
 
 The analog soil moisture sensor (like the ones with the "Capacitive Soil Moisture 
 Sensor v1.2" label) can be connected by wiring the "AOUT" pin of the component with the 
@@ -90,7 +90,7 @@ before. While the relais requires a 5V power source, the switches can be trigger
 default) to the associated relais pin interrupting the data connection to the ESP32, the other 
 relais pin needs to be connected to the "Irrigator switch pin" (23 by default).
 
-### Piezo buzzer (signaler)
+### 1.2.5 Piezo buzzer (signaler)
 
 For informing the user of the device state, configurable warnings or errors during operation, 
 a piezo buzzer can be connected by wiring the "Buzzer pin" (18 by default) to the "+" of the buzzer 
